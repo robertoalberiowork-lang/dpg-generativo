@@ -1,0 +1,681 @@
+<!doctype html><html lang="it"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Design generativo in polimero: dall'applicazione al pezzo ridisegnato per la produzione additiva. Stessa funzione, meno materiale dove non lavora.">
+<meta name="theme-color" content="#0B0B0C">
+<title>Ridisegno del pezzo · Due Pi Greco</title>
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+
+<link rel="stylesheet" href="assets/fonts.css"><link rel="stylesheet" href="assets/stile-r07.css"><link rel="stylesheet" href="assets/generativo.css">
+<script>document.documentElement.classList.add('js')</script>
+<script src="assets/comune.js"></script>
+</head><body class="r07 p-gen ">
+<!-- DPG-WEB · Ridisegno del pezzo. FILE GENERATO da _lavoro/build_generativo.py (testi in _lavoro/testi.py).
+     Involucro da dpg-sito-rev09/sito/faq.html, link interni portati al sito vivo dpg-dicembre. -->
+<a class="salta" href="#contenuto" data-i="salta">Vai al contenuto</a>
+
+<!-- BARRA (manuale 4.1): fissa, trasparente sopra la testata scura; .piena dopo 80 px. Il pannello telefono lo apre comune.js.
+     Parte comune a tutte le pagine (_lavoro/r07/parti/barra.html): la pagina corrente riceve aria-current dal build. -->
+<header class="topbar barra su-nero"><div class="barra-dentro">
+  <a class="marchio" href="https://robertoalberiowork-lang.github.io/dpg-dicembre/index.html" aria-label="Due Pi Greco, home"><span class="logo"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 855 1002" role="img" aria-label="Due Pi Greco"><title>Due Pi Greco</title><g transform="translate(0.000000,1002.000000) scale(0.100000,-0.100000)" fill-rule="evenodd"><path class="dpg-nero" fill="#0B0B0C" d="M2185 8777 c-3 -7 -4 -120 -3 -252 l3 -240 2850 -5 c1568 -3 2851 -6 2853 -8 1 -1 1 -1634 0 -3629 l-3 -3628 -3630 0 -3630 0 -3 2839 c-1 2078 -5 2843 -13 2852 -12 15 -448 21 -483 8 -15 -6 -16 -288 -16 -3105 l0 -3099 26 -10 c41 -16 8226 -13 8247 3 16 11 17 274 15 4147 l-3 4135 -3103 3 c-2502 2 -3104 0 -3107 -11z"/><path class="dpg-rosso" fill="#ED1B24" d="M555 9234 c-11 -2 -47 -9 -80 -16 -166 -31 -303 -146 -351 -294 -23 -73 -32 -335 -12 -352 12 -9 69 -12 224 -10 l209 3 11 90 c15 114 27 146 67 176 31 23 38 24 199 24 l168 0 37 -38 38 -37 0 -124 c0 -192 8 -187 -415 -291 -325 -80 -374 -100 -451 -182 -89 -95 -94 -120 -94 -483 l0 -315 715 0 715 0 0 190 0 190 -490 5 -490 5 -3 35 c-4 47 34 120 74 142 17 10 69 27 115 38 110 27 253 63 379 97 335 91 429 226 417 596 -8 225 -38 320 -133 414 -115 112 -211 136 -564 139 -146 1 -274 1 -285 -2z M2289 6883 c-23 -38 -72 -113 -108 -168 -35 -55 -82 -127 -103 -159 -21 -33 -38 -67 -38 -77 0 -11 27 -34 73 -63 257 -160 309 -192 325 -201 9 -6 36 -23 60 -38 23 -15 59 -37 80 -48 20 -11 51 -29 67 -39 17 -10 41 -25 55 -33 14 -7 84 -47 155 -89 127 -73 263 -148 316 -175 15 -7 32 -20 39 -28 13 -16 13 -19 -20 -140 -12 -44 -26 -96 -30 -115 -4 -19 -25 -98 -45 -175 -21 -77 -41 -156 -45 -176 -3 -19 -10 -41 -14 -47 -3 -6 -10 -30 -15 -54 -5 -24 -26 -106 -46 -183 -21 -77 -41 -156 -45 -175 -4 -19 -25 -98 -45 -175 -21 -77 -41 -156 -45 -175 -5 -19 -18 -71 -30 -115 -12 -44 -26 -96 -30 -115 -5 -19 -18 -71 -30 -115 -12 -44 -26 -96 -30 -115 -4 -19 -25 -98 -45 -175 -21 -77 -41 -156 -45 -175 -9 -38 -56 -215 -91 -345 -11 -44 -25 -96 -29 -115 -5 -19 -18 -71 -30 -115 -12 -44 -26 -96 -30 -115 -4 -19 -15 -62 -24 -95 -23 -86 -21 -103 12 -111 15 -4 70 -18 122 -32 52 -13 111 -28 130 -32 19 -4 71 -18 115 -31 44 -12 98 -23 119 -23 43 -1 43 -2 79 139 9 33 21 80 28 105 6 25 15 61 19 80 4 19 18 71 30 115 12 44 26 96 30 115 4 19 22 87 38 150 87 330 105 398 112 431 3 19 10 41 14 47 3 6 10 30 15 54 5 24 25 106 46 183 20 77 41 156 45 175 4 19 22 87 38 150 85 321 105 398 112 430 4 19 18 71 30 115 12 44 26 96 30 115 4 19 25 98 45 175 21 77 41 156 46 175 54 232 56 234 127 204 127 -55 332 -106 422 -107 78 0 206 30 369 89 114 41 119 41 127 7 3 -16 10 -41 15 -58 5 -16 23 -84 39 -150 38 -144 81 -309 122 -465 16 -63 34 -131 38 -150 4 -19 24 -98 45 -175 50 -193 89 -340 140 -540 24 -93 58 -224 75 -290 18 -66 36 -136 40 -155 4 -19 18 -71 30 -115 12 -44 26 -96 30 -115 4 -19 18 -71 30 -115 12 -44 25 -96 30 -115 4 -19 24 -96 43 -170 48 -181 73 -279 81 -314 7 -27 9 -28 54 -23 26 3 72 13 102 22 53 15 294 79 335 89 11 3 32 7 48 11 32 6 34 23 11 104 -22 81 -40 147 -59 221 -9 36 -22 88 -29 115 -8 28 -20 77 -29 110 -52 199 -65 251 -92 355 -10 36 -23 88 -30 115 -7 28 -19 70 -26 95 -6 25 -15 61 -19 80 -7 35 -52 204 -92 350 -11 41 -24 91 -28 110 -4 19 -24 98 -45 175 -20 77 -41 156 -45 175 -4 19 -18 71 -30 115 -12 44 -25 96 -30 115 -7 32 -31 124 -112 430 -16 63 -34 131 -38 150 -14 65 -32 135 -45 175 -25 74 -28 121 -10 139 9 9 20 16 25 16 5 0 44 20 86 45 41 25 78 45 81 45 3 0 39 20 80 45 40 25 76 45 79 45 7 0 583 348 717 433 53 34 97 68 97 76 0 8 -20 44 -43 80 -24 37 -64 98 -89 136 -129 201 -160 246 -172 251 -8 3 -60 -24 -117 -60 -148 -93 -623 -378 -694 -417 -33 -18 -73 -40 -90 -50 -16 -10 -50 -29 -75 -42 -25 -14 -74 -41 -110 -61 -184 -102 -527 -265 -660 -313 -158 -59 -207 -53 -459 54 -79 34 -460 223 -541 270 -19 11 -71 39 -115 63 -94 51 -313 176 -430 247 -114 67 -357 217 -422 260 -46 29 -89 53 -97 53 -7 0 -33 -30 -57 -67z"/></g></svg></span><b>DUE PI GRECO</b></a>
+  <span class="targhetta">Demo · Rev. 07</span>
+  <nav class="nav" aria-label="Menu" data-i-aria="nav_menu">
+    <a href="https://robertoalberiowork-lang.github.io/dpg-dicembre/tecnologie.html" data-i="nav_tec">Tecnologie</a>
+    <div class="menu-voce"><button type="button" class="menu-apri" aria-expanded="false" aria-controls="menu-app" data-i="nav_app">Applicazioni</button>
+      <div class="menu-sotto" id="menu-app">
+        <a href="https://robertoalberiowork-lang.github.io/dpg-dicembre/settore-oem.html"><i>01</i><b data-i="p_s1">Macchine industriali e OEM</b><span data-i="nav_s1d">carter, formati, attrezzaggi, ricambi</span></a>
+        <a href="https://robertoalberiowork-lang.github.io/dpg-dicembre/settore-vsp.html"><i>02</i><b data-i="p_s2">Mezzi speciali e allestimenti</b><span data-i="nav_s2d">allestimenti, flotte, finitura da carrozzeria</span></a>
+        <a href="https://robertoalberiowork-lang.github.io/dpg-dicembre/settore-phm.html"><i>03</i><b data-i="p_s3">Pharma e macchine di processo</b><span data-i="nav_s3d">parti a formato, dossier, cleanroom</span></a>
+        <a class="menu-tutte" href="https://robertoalberiowork-lang.github.io/dpg-dicembre/applicazioni.html"><i>17</i><b data-i="nav_tutti">Tutte le applicazioni</b><span data-i="nav_fam">Famiglie di parti</span></a>
+      </div></div>
+    <a href="https://robertoalberiowork-lang.github.io/dpg-dicembre/materiali.html" data-i="nav_mat">Materiali</a>
+    <a href="https://robertoalberiowork-lang.github.io/dpg-dicembre/casi.html" data-i="nav_casi">Casi</a>
+    <a href="https://robertoalberiowork-lang.github.io/dpg-dicembre/contatti.html" data-i="nav_cont">Contatti</a>
+  </nav>
+  <div class="lingue" role="group" aria-label="Lingua" data-i-aria="lingua">
+    <button type="button" class="lang attiva" data-lang="it" lang="it" aria-pressed="true">IT</button>
+    <button type="button" class="lang" data-lang="de" lang="de" aria-pressed="false">DE</button>
+    <button type="button" class="lang" data-lang="en" lang="en" aria-pressed="false">EN</button>
+  </div>
+  <a class="btn btn--contorno btn--p btn-barra" href="https://robertoalberiowork-lang.github.io/dpg-dicembre/preventivo.html" data-i="nav_prev">Preventivo</a>
+  <button type="button" class="menu-tasto" aria-expanded="false" aria-controls="menu-pannello" data-i="nav_menu">Menu</button>
+</div></header>
+
+<!-- PANNELLO TELEFONO: data-bp e' la larghezza da cui la barra torna intera (comune.js lo chiude oltre questa misura) -->
+<div class="menu-pannello" id="menu-pannello" role="dialog" aria-modal="true" aria-label="Menu" data-i-aria="nav_menu" data-bp="1080">
+  <div class="mp-testa"><a class="marchio" href="https://robertoalberiowork-lang.github.io/dpg-dicembre/index.html" aria-label="Due Pi Greco, home"><span class="logo"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 855 1002" role="img" aria-label="Due Pi Greco"><title>Due Pi Greco</title><g transform="translate(0.000000,1002.000000) scale(0.100000,-0.100000)" fill-rule="evenodd"><path class="dpg-nero" fill="#0B0B0C" d="M2185 8777 c-3 -7 -4 -120 -3 -252 l3 -240 2850 -5 c1568 -3 2851 -6 2853 -8 1 -1 1 -1634 0 -3629 l-3 -3628 -3630 0 -3630 0 -3 2839 c-1 2078 -5 2843 -13 2852 -12 15 -448 21 -483 8 -15 -6 -16 -288 -16 -3105 l0 -3099 26 -10 c41 -16 8226 -13 8247 3 16 11 17 274 15 4147 l-3 4135 -3103 3 c-2502 2 -3104 0 -3107 -11z"/><path class="dpg-rosso" fill="#ED1B24" d="M555 9234 c-11 -2 -47 -9 -80 -16 -166 -31 -303 -146 -351 -294 -23 -73 -32 -335 -12 -352 12 -9 69 -12 224 -10 l209 3 11 90 c15 114 27 146 67 176 31 23 38 24 199 24 l168 0 37 -38 38 -37 0 -124 c0 -192 8 -187 -415 -291 -325 -80 -374 -100 -451 -182 -89 -95 -94 -120 -94 -483 l0 -315 715 0 715 0 0 190 0 190 -490 5 -490 5 -3 35 c-4 47 34 120 74 142 17 10 69 27 115 38 110 27 253 63 379 97 335 91 429 226 417 596 -8 225 -38 320 -133 414 -115 112 -211 136 -564 139 -146 1 -274 1 -285 -2z M2289 6883 c-23 -38 -72 -113 -108 -168 -35 -55 -82 -127 -103 -159 -21 -33 -38 -67 -38 -77 0 -11 27 -34 73 -63 257 -160 309 -192 325 -201 9 -6 36 -23 60 -38 23 -15 59 -37 80 -48 20 -11 51 -29 67 -39 17 -10 41 -25 55 -33 14 -7 84 -47 155 -89 127 -73 263 -148 316 -175 15 -7 32 -20 39 -28 13 -16 13 -19 -20 -140 -12 -44 -26 -96 -30 -115 -4 -19 -25 -98 -45 -175 -21 -77 -41 -156 -45 -176 -3 -19 -10 -41 -14 -47 -3 -6 -10 -30 -15 -54 -5 -24 -26 -106 -46 -183 -21 -77 -41 -156 -45 -175 -4 -19 -25 -98 -45 -175 -21 -77 -41 -156 -45 -175 -5 -19 -18 -71 -30 -115 -12 -44 -26 -96 -30 -115 -5 -19 -18 -71 -30 -115 -12 -44 -26 -96 -30 -115 -4 -19 -25 -98 -45 -175 -21 -77 -41 -156 -45 -175 -9 -38 -56 -215 -91 -345 -11 -44 -25 -96 -29 -115 -5 -19 -18 -71 -30 -115 -12 -44 -26 -96 -30 -115 -4 -19 -15 -62 -24 -95 -23 -86 -21 -103 12 -111 15 -4 70 -18 122 -32 52 -13 111 -28 130 -32 19 -4 71 -18 115 -31 44 -12 98 -23 119 -23 43 -1 43 -2 79 139 9 33 21 80 28 105 6 25 15 61 19 80 4 19 18 71 30 115 12 44 26 96 30 115 4 19 22 87 38 150 87 330 105 398 112 431 3 19 10 41 14 47 3 6 10 30 15 54 5 24 25 106 46 183 20 77 41 156 45 175 4 19 22 87 38 150 85 321 105 398 112 430 4 19 18 71 30 115 12 44 26 96 30 115 4 19 25 98 45 175 21 77 41 156 46 175 54 232 56 234 127 204 127 -55 332 -106 422 -107 78 0 206 30 369 89 114 41 119 41 127 7 3 -16 10 -41 15 -58 5 -16 23 -84 39 -150 38 -144 81 -309 122 -465 16 -63 34 -131 38 -150 4 -19 24 -98 45 -175 50 -193 89 -340 140 -540 24 -93 58 -224 75 -290 18 -66 36 -136 40 -155 4 -19 18 -71 30 -115 12 -44 26 -96 30 -115 4 -19 18 -71 30 -115 12 -44 25 -96 30 -115 4 -19 24 -96 43 -170 48 -181 73 -279 81 -314 7 -27 9 -28 54 -23 26 3 72 13 102 22 53 15 294 79 335 89 11 3 32 7 48 11 32 6 34 23 11 104 -22 81 -40 147 -59 221 -9 36 -22 88 -29 115 -8 28 -20 77 -29 110 -52 199 -65 251 -92 355 -10 36 -23 88 -30 115 -7 28 -19 70 -26 95 -6 25 -15 61 -19 80 -7 35 -52 204 -92 350 -11 41 -24 91 -28 110 -4 19 -24 98 -45 175 -20 77 -41 156 -45 175 -4 19 -18 71 -30 115 -12 44 -25 96 -30 115 -7 32 -31 124 -112 430 -16 63 -34 131 -38 150 -14 65 -32 135 -45 175 -25 74 -28 121 -10 139 9 9 20 16 25 16 5 0 44 20 86 45 41 25 78 45 81 45 3 0 39 20 80 45 40 25 76 45 79 45 7 0 583 348 717 433 53 34 97 68 97 76 0 8 -20 44 -43 80 -24 37 -64 98 -89 136 -129 201 -160 246 -172 251 -8 3 -60 -24 -117 -60 -148 -93 -623 -378 -694 -417 -33 -18 -73 -40 -90 -50 -16 -10 -50 -29 -75 -42 -25 -14 -74 -41 -110 -61 -184 -102 -527 -265 -660 -313 -158 -59 -207 -53 -459 54 -79 34 -460 223 -541 270 -19 11 -71 39 -115 63 -94 51 -313 176 -430 247 -114 67 -357 217 -422 260 -46 29 -89 53 -97 53 -7 0 -33 -30 -57 -67z"/></g></svg></span><b>DUE PI GRECO</b></a>
+    <button type="button" class="menu-tasto" data-menu-chiudi data-i="nav_chiudi">Chiudi</button></div>
+  <ul class="mp-voci">
+    <li><a href="https://robertoalberiowork-lang.github.io/dpg-dicembre/index.html" data-i="nav_home">Home</a></li>
+    <li><a href="https://robertoalberiowork-lang.github.io/dpg-dicembre/tecnologie.html" data-i="nav_tec">Tecnologie</a></li>
+    <li><a href="https://robertoalberiowork-lang.github.io/dpg-dicembre/applicazioni.html" data-i="nav_app">Applicazioni</a></li>
+    <li><a href="https://robertoalberiowork-lang.github.io/dpg-dicembre/materiali.html" data-i="nav_mat">Materiali</a></li>
+    <li><a href="https://robertoalberiowork-lang.github.io/dpg-dicembre/casi.html" data-i="nav_casi">Casi</a></li>
+    <li><a href="https://robertoalberiowork-lang.github.io/dpg-dicembre/contatti.html" data-i="nav_cont">Contatti</a></li>
+  </ul>
+  <a class="btn btn--primario mp-cta" href="https://robertoalberiowork-lang.github.io/dpg-dicembre/preventivo.html" data-i="nav_prev">Preventivo</a>
+  <p class="etichetta mp-lab" data-i="nav_set">Settori</p>
+  <ul class="mp-settori">
+    <li><a href="https://robertoalberiowork-lang.github.io/dpg-dicembre/settore-oem.html"><span class="solo-lettore">01 </span><b data-i="p_s1">Macchine industriali e OEM</b><span data-i="nav_s1d">carter, formati, attrezzaggi, ricambi</span></a></li>
+    <li><a href="https://robertoalberiowork-lang.github.io/dpg-dicembre/settore-vsp.html"><span class="solo-lettore">02 </span><b data-i="p_s2">Mezzi speciali e allestimenti</b><span data-i="nav_s2d">allestimenti, flotte, finitura da carrozzeria</span></a></li>
+    <li><a href="https://robertoalberiowork-lang.github.io/dpg-dicembre/settore-phm.html"><span class="solo-lettore">03 </span><b data-i="p_s3">Pharma e macchine di processo</b><span data-i="nav_s3d">parti a formato, dossier, cleanroom</span></a></li>
+  </ul>
+  <p class="etichetta mp-lab" data-i="top_c">Contatti</p>
+  <p class="mp-contatti"><a href="mailto:info@duepigreco3d.it">info@duepigreco3d.it</a><br><a href="tel:+390423715172">+39 0423 715172</a></p>
+  <p class="etichetta mp-lab" id="mp-lingua" data-i="lingua">Lingua</p>
+  <div class="mp-lingue" role="group" aria-labelledby="mp-lingua">
+    <button type="button" class="lang attiva" data-lang="it" lang="it" aria-pressed="true">IT</button>
+    <button type="button" class="lang" data-lang="de" lang="de" aria-pressed="false">DE</button>
+    <button type="button" class="lang" data-lang="en" lang="en" aria-pressed="false">EN</button>
+  </div>
+</div>
+
+<main id="contenuto" tabindex="-1">
+
+<section class="testata su-nero" aria-labelledby="h-titolo">
+  <div class="griglia testata-testa">
+    <div class="testata-titolo rivela">
+      <nav class="briciole" aria-label="Sei qui"><a href="https://robertoalberiowork-lang.github.io/dpg-dicembre/index.html">Due Pi Greco</a><span aria-hidden="true">/</span><span aria-current="page" data-i="g_bric">Ridisegno del pezzo</span></nav>
+      <h1 id="h-titolo" data-i="g_h1">Lo stesso pezzo, disegnato per l'additive.</h1>
+    </div>
+    <div class="testata-lato rivela r2">
+      <p class="lead" data-i="g_lead">Design generativo in polimero. Partiamo da che cosa fa il pezzo nella vostra macchina e lo ridisegniamo per il processo che lo produce: stessa funzione, meno di quello che non lavora.</p>
+      <div class="testata-azioni">
+        <a class="btn btn--primario btn--g" href="mailto:info@duepigreco3d.it?subject=Ridisegno%20del%20pezzo" data-i="g_cta">Mandateci lo STEP</a>
+        <a class="link" href="https://robertoalberiowork-lang.github.io/dpg-dicembre/"><span data-i="g_sito">Il sito Due Pi Greco</span> <span class="freccia" aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </div>
+  <div class="griglia g-coppia g-coppia--testata rivela r3">
+    <figure class="g-fig "><span class="g-img"><span class="g-eti etichetta" data-i="g_oggi">Con i vincoli di oggi</span><img src="img/stella_oggi.webp" width="836" height="626" alt="Rendering: stella portabottiglie fatta di lastre piatte, tasche dritte e distanziali" data-i-alt="g_alt_h1" loading="lazy" decoding="async"></span></figure>
+    <figure class="g-fig "><span class="g-img"><span class="g-eti etichetta" data-i="g_ridis">Progettato per la sinterizzazione</span><img src="img/stella_ridisegno.webp" width="836" height="626" alt="Rendering: la stessa stella ridisegnata, con tasche sagomate, segmenti a scatto e nervature" data-i-alt="g_alt_h2" loading="lazy" decoding="async"></span></figure>
+    <p class="g-resa" data-i="g_resa">Resa illustrativa, non un pezzo di un cliente.</p>
+  </div>
+</section>
+
+<section class="sezione su-carta" id="applicazione" aria-labelledby="h-app">
+  <div class="griglia testa-split"><div class="ts-titolo rivela"><p class="occhiello" data-i="a_o">01 · Prima del disegno</p><h2 id="h-app" data-i="a_t">Si parte da che cosa fa il pezzo.</h2></div><p class="ts-lead lead lead--corpo rivela r2" data-i="a_p">Il design generativo non comincia dal file. Comincia dall'applicazione: la macchina, la linea, la mano che usa il pezzo. Il componente si guarda dentro tutto il sistema.</p></div>
+  <ul class="griglia g-voci"><li class="rivela r1"><span class="etichetta">01</span><b data-i="a1_t">Il sistema</b><p data-i="a1_p">Che cosa tocca il pezzo, che cosa porta, che cosa gli sta intorno. Un attacco che il cliente ha già si tiene: la libertà sta dentro.</p></li><li class="rivela r2"><span class="etichetta">02</span><b data-i="a2_t">Il montaggio</b><p data-i="a2_p">Chi lo monta, in che ordine, con quali attrezzi. Riferimenti che si trovano da soli, scatti al posto di viti, meno pezzi da contare.</p></li><li class="rivela r3"><span class="etichetta">03</span><b data-i="a3_t">La funzione</b><p data-i="a3_p">Dove si appoggia, dove spinge, che cosa non deve mai muoversi. Il materiale va dove passa il carico.</p></li><li class="rivela r4"><span class="etichetta">04</span><b data-i="a4_t">L'ergonomia</b><p data-i="a4_p">La presa, il gesto, quante volte al giorno. Un pezzo che si usa bene si monta meglio e si rompe meno.</p></li><li class="rivela r4"><span class="etichetta">05</span><b data-i="a5_t">La produzione</b><p data-i="a5_p">Come sta in macchina, quale finitura serve, quanti pezzi all'anno. Il disegno tiene conto del processo fin dall'inizio.</p></li></ul>
+  <div class="griglia"><div class="riquadro g-riq rivela"><p data-i="a_r">Il ridisegno vale solo se il pezzo continua a fare il suo lavoro nel vostro sistema.</p></div></div>
+</section>
+
+<section class="sezione su-nero" id="leve" aria-labelledby="h-leve">
+  <div class="griglia testa-split"><div class="ts-titolo rivela"><p class="occhiello" data-i="l_o">02 · Dove rende</p><h2 id="h-leve" data-i="l_t">Tre leve, tre casi.</h2></div><p class="ts-lead lead lead--corpo rivela r2" data-i="l_p">Stessa macchina, stesso materiale, stessa finitura: si cambia solo il disegno. I numeri sono stime di calcolo sul costo del pezzo, fatte con la stessa scheda per oggi e per il ridisegno.</p></div>
+  <div class="griglia g-leve"><article class="g-leva rivela r1"><figure class="g-fig "><span class="g-img"><span class="g-eti etichetta" data-i="stima">Stima di calcolo</span><img src="img/dima_sezione.webp" width="1600" height="929" alt="Rendering: sezione di una dima, a confronto lo svuotato a celle e il cassone ridisegnato in azzurro" data-i-alt="l1_alt" loading="lazy" decoding="async"></span></figure><span class="etichetta">01</span><h3 data-i="l1_t">Il materiale dove il pezzo si piega</h3><p data-i="l1_p">Una dima che lavora a sbalzo, oggi svuotata con una pelle di spessore costante e celle tutte uguali. Il ridisegno mette le pareti dove la dima si piega: un cassone più spesso alla radice. Fuori, la forma resta identica.</p><p class="g-num" data-i="l1_n">−17% di materiale · −8% di costo del pezzo</p><p class="g-stato" data-i="l1_s">Due calcoli indipendenti concordano. Prima della serie, due campioni al banco.</p></article><article class="g-leva rivela r2"><figure class="g-fig "><span class="g-img"><span class="g-eti etichetta" data-i="stima">Stima di calcolo</span><img src="img/copertura.webp" width="1600" height="978" alt="Rendering: portante nero di una copertura, con culle, cerniera e sedi delle viti segnate in azzurro" data-i-alt="l2_alt" loading="lazy" decoding="async"></span></figure><span class="etichetta">02</span><h3 data-i="l2_t">La fase che sparisce</h3><p data-i="l2_p">La copertura di un braccio robot. Il portante si tinge nero in massa invece di essere verniciato, e prende nel pezzo culle, cerniera e sedi delle viti. Il risparmio non viene dal materiale: viene dalla verniciatura che non c'è più.</p><p class="g-num" data-i="l2_n">−15/17% di costo del pezzo</p><p class="g-stato" data-i="l2_s">Se la macchina del nero prende il pezzo intero e il cliente accetta il nero.</p></article><article class="g-leva rivela r3"><figure class="g-fig "><span class="g-img"><span class="g-eti etichetta" data-i="stima">Stima di calcolo</span><img src="img/clip_stecca.webp" width="1600" height="900" alt="Rendering: dieci clip a scatto unite in una stecca" data-i-alt="l3_alt" loading="lazy" decoding="async"></span></figure><span class="etichetta">03</span><h3 data-i="l3_t">Pezzi piccoli, serie grandi</h3><p data-i="l3_p">Una clip a scatto da diecimila pezzi. Più sottile dove non lavora, gancio a sezione variabile, dieci clip unite in una stecca che si stacca al montaggio.</p><p class="g-num" data-i="l3_n">da 0,155 a 0,080 € di costo a pezzo</p><p class="g-stato" data-i="l3_s">Stima a 10.000 pezzi. La tenuta va provata sui campioni.</p></article></div>
+  <p class="griglia g-nota"><span data-i="l_nota">Stime di calcolo. Nessuno di questi ridisegni è ancora in produzione: ogni scheda dice che cosa serve per verificarla.</span></p>
+</section>
+
+<section class="sezione su-carta" id="strutture" aria-labelledby="h-str">
+  <div class="griglia testa-split"><div class="ts-titolo rivela"><p class="occhiello" data-i="s_o">03 · Strutture meccaniche efficienti</p><h2 id="h-str" data-i="s_t">La forma porta il carico, non la massa.</h2></div><p class="ts-lead lead lead--corpo rivela r2" data-i="s_p">Una mensola di prova: 120 mm a sbalzo, due viti a parete, lo stesso carico in punta. Tre modi di farla, con lo stesso calcolo.</p></div>
+  <div class="griglia g-due">
+    <div class="g-tab rivela">
+      <table class="g-tabella"><thead><tr><th scope="col" data-i="s_c1">Versione</th><th scope="col" data-i="s_c2">Massa</th><th scope="col" data-i="s_c3">Carico per grammo</th></tr></thead>
+      <tbody><tr><th scope="row" data-i="s_r1">Piena</th><td>151 g</td><td>3,0 N/g</td></tr><tr><th scope="row" data-i="s_r2">Svuotata, come si fa oggi</th><td>53 g</td><td>5,6 N/g</td></tr><tr class=g-meglio><th scope="row" data-i="s_r3">Albero, o arco con tirante</th><td>24 g</td><td>8,4 N/g</td></tr></tbody></table>
+      <p class="g-stato" data-i="s_d">Lo stesso lavoro con un sesto del materiale. Confronto di calcolo, non una prova di laboratorio.</p>
+    </div>
+    <figure class="g-fig rivela r2"><span class="g-img"><img src="img/gabbia.webp" width="1600" height="978" alt="Rendering: guida a gabbia fatta di tondini e anelli, a confronto con la versione alleggerita in azzurro" data-i-alt="s_alt3" loading="lazy" decoding="async"></span><figcaption data-i="s_g">Una guida a gabbia: tondini e anelli solo dove passa il prodotto.</figcaption></figure>
+  </div>
+  <div class="griglia g-coppia rivela">
+    <figure class="g-fig "><span class="g-img"><span class="g-eti etichetta" data-i="g_oggi">Con i vincoli di oggi</span><img src="img/staffa_oggi.webp" width="836" height="626" alt="Rendering: staffa portacavi in lamiera piegata, con il connettore" data-i-alt="s_alt1" loading="lazy" decoding="async"></span></figure>
+    <figure class="g-fig "><span class="g-img"><span class="g-eti etichetta" data-i="g_ridis">Progettato per la sinterizzazione</span><img src="img/staffa_ridisegno.webp" width="836" height="626" alt="Rendering: la stessa staffa ridisegnata, con sede sagomata, linguetta e guidacavi" data-i-alt="s_alt2" loading="lazy" decoding="async"></span></figure>
+    <p class="g-resa" data-i="g_resa">Resa illustrativa, non un pezzo di un cliente.</p>
+  </div>
+</section>
+
+<section class="sezione su-nero" id="natura" aria-labelledby="h-nat">
+  <div class="griglia testa-split"><div class="ts-titolo rivela"><p class="occhiello" data-i="n_o">04 · Strutture ispirate alla natura</p><h2 id="h-nat" data-i="n_t">La natura dà le idee. Il calcolo decide.</h2></div><p class="ts-lead lead lead--corpo rivela r2" data-i="n_p">Il nido d'ape, l'osso con la sua pelle e il suo scheletro interno, le ossa cave degli uccelli, le radici che si allargano all'attacco, le spugne di vetro dei fondali. Sono soluzioni provate da milioni di anni, ciascuna per il suo carico.</p></div>
+  <div class="griglia g-due g-due--inv">
+    <figure class="g-fig rivela"><span class="g-img"><img src="img/nido.webp" width="1600" height="978" alt="Rendering: griglia a nido d'ape con nervature in azzurro e piedi in arancio" data-i-alt="n_alt" loading="lazy" decoding="async"></span><figcaption data-i="n_d">Una griglia a nido d'ape: qui la struttura che c'è lavora già bene, e la teniamo. È un verdetto anche questo.</figcaption></figure>
+    <div class="g-testo rivela r2"><p class="lead lead--corpo" data-i="n_p2">Nella mensola di prova le forme copiate alla lettera hanno portato da 4,4 a 5,2 N per grammo. L'albero e l'arco con tirante, che dalla natura prendono il principio e non la forma, sono arrivati a 8,4. Per questo partiamo dal carico vero del vostro pezzo, non da una figura.</p></div>
+  </div>
+</section>
+
+<section class="sezione su-carta" id="calcolo" aria-labelledby="h-calc">
+  <div class="griglia testa-split"><div class="ts-titolo rivela"><p class="occhiello" data-i="c_o">05 · Il calcolo prima del campione</p><h2 id="h-calc" data-i="c_t">Si simula, poi si produce.</h2></div></div>
+  <div class="griglia g-due">
+    <ul class="g-voci g-voci--col"><li class="rivela r1"><span class="etichetta">01</span><b data-i="c1_t">Simulazione fluidodinamica</b><p data-i="c1_p">Per giranti, ventole e condotti: come cambia il flusso quando cambia la forma, prima di produrre il primo pezzo.</p></li><li class="rivela r2"><span class="etichetta">02</span><b data-i="c2_t">Calcolo strutturale</b><p data-i="c2_p">Rigidezza, sforzi, fatica di scatti e lamelle. Il pezzo di oggi, che esiste e funziona, è il controllo che tara il calcolo.</p></li><li class="rivela r3"><span class="etichetta">03</span><b data-i="c3_t">Calcolo numerico</b><p data-i="c3_p">Per i casi che un modello pronto non copre: un meccanismo, una curva di carico, una famiglia di varianti da confrontare.</p></li><li class="rivela r4"><span class="etichetta">04</span><b data-i="c4_t">Un generatore di strutture</b><p data-i="c4_p">In messa a punto: propone strutture meccaniche e le verifica con il calcolo nello stesso passaggio.</p></li></ul>
+    <div class="rivela r2"><figure class="g-fig "><span class="g-img"><img src="img/girante.webp" width="1600" height="1000" alt="Rendering: girante alleggerita con nervature sul fondo" data-i-alt="c_alt" loading="lazy" decoding="async"></span><figcaption data-i="c_d">Una girante alleggerita: nervature sul fondo, controllate con il calcolo del flusso.</figcaption></figure>
+      <div class="riquadro g-riq"><p data-i="c_r">Ogni numero dice da dove viene: un vostro dato, un nostro calcolo, la scheda del materiale o un'ipotesi.</p></div></div>
+  </div>
+</section>
+
+<section class="sezione su-nero" id="riposizionare" aria-labelledby="h-rip">
+  <div class="griglia testa-split"><div class="ts-titolo rivela"><p class="occhiello" data-i="r_o">06 · Riposizionare il prodotto</p><h2 id="h-rip" data-i="r_t">La macchina resta la vostra. Cambia come si presenta.</h2></div><p class="ts-lead lead lead--corpo rivela r2" data-i="r_p">Pochi pezzi, ognuno con una funzione, sugli attacchi che la macchina ha già. Così un prodotto sale di livello senza rifare la carrozzeria e senza uno stampo per ogni versione.</p></div>
+  <div class="griglia g-due">
+    <div class="g-testo rivela"><ul class="g-lista"><li data-i="r1">La luce che dice lo stato, leggibile da lontano</li><li data-i="r2">La cornice del pannello operatore, con la presa giusta</li><li data-i="r3">Maniglie e logo in rilievo, nel colore del marchio</li><li data-i="r4">Tappi e chiusure che portano le funzioni nel pezzo</li><li data-i="r5">La versione per un cliente o una flotta: la variante è un file</li></ul>
+      <div class="riquadro g-riq"><span class="etichetta" data-i="r_pr">Prendiamo principi, non forme</span><ul class="g-lista g-lista--piccola"><li data-i="r_pr1">Interfaccia comune, dentro libero: si tengono gli attacchi del cliente.</li><li data-i="r_pr2">Il materiale fa da meccanismo: scatti, denti e lamelle nel pezzo.</li><li data-i="r_pr3">L'abilità passa dalla mano alla forma: il pezzo si monta giusto da solo.</li></ul></div></div>
+    <figure class="g-fig rivela r2"><span class="g-img"><img src="img/consolle.webp" width="1500" height="1000" alt="Rendering: la stessa consolle in due versioni, antracite e rossa con uno stemma generico" data-i-alt="r_alt3" loading="lazy" decoding="async"></span><figcaption data-i="r_d">La stessa consolle per due flotte: cambiano colore, comandi e stemma, non lo stampo.</figcaption></figure>
+  </div>
+  <div class="griglia g-coppia rivela">
+    <figure class="g-fig "><span class="g-img"><span class="g-eti etichetta" data-i="g_oggi">Con i vincoli di oggi</span><img src="img/profilo_oggi.webp" width="836" height="626" alt="Rendering: profilo in alluminio con tappo nero, presa e coperchietti separati" data-i-alt="r_alt1" loading="lazy" decoding="async"></span></figure>
+    <figure class="g-fig "><span class="g-img"><span class="g-eti etichetta" data-i="g_ridis">Progettato per la sinterizzazione</span><img src="img/profilo_ridisegno.webp" width="836" height="626" alt="Rendering: lo stesso profilo con un tappo unico che integra presa e passacavo" data-i-alt="r_alt2" loading="lazy" decoding="async"></span></figure>
+    <p class="g-resa" data-i="g_resa">Resa illustrativa, non un pezzo di un cliente.</p>
+  </div>
+</section>
+
+<section class="sezione su-carta" id="verdetto" aria-labelledby="h-ver">
+  <div class="griglia g-due g-due--inv">
+    <figure class="g-fig rivela"><span class="g-img"><img src="img/svuotato.webp" width="1600" height="978" alt="Rendering: sezione di un blocco già svuotato, a confronto con il ridisegno" data-i-alt="v_alt" loading="lazy" decoding="async"></span></figure>
+    <div class="g-testo rivela r2"><p class="occhiello" data-i="v_o">07 · Il verdetto può essere no</p><h2 id="h-ver" data-i="v_t">Ve lo diciamo prima di proporre un cambio.</h2>
+      <p class="lead lead--corpo" data-i="v_p">Un blocco che il reparto svuota già con camere chiuse guadagna dal ridisegno il 2-3%. Un pezzo il cui costo è quasi tutto ingombro cambia poco, qualunque cosa si tolga dentro. In questi casi la scheda lo scrive, e il pezzo resta com'è.</p></div>
+  </div>
+</section>
+
+<section class="sezione su-nero" id="metodo" aria-labelledby="h-met">
+  <div class="griglia testa-split"><div class="ts-titolo rivela"><p class="occhiello" data-i="w_o">08 · Come lavoriamo</p><h2 id="h-met" data-i="w_t">Una variabile alla volta.</h2></div></div>
+  <ol class="griglia g-passi"><li class="rivela r1"><span class="etichetta">01</span><p data-i="w1">Capire l'applicazione: sistema, montaggio, funzione, ergonomia.</p></li><li class="rivela r2"><span class="etichetta">02</span><p data-i="w2">Partire dal pezzo com'è prodotto oggi, dal file vero del reparto.</p></li><li class="rivela r3"><span class="etichetta">03</span><p data-i="w3">Cambiare solo il disegno. Stessa scheda costo per oggi e per il ridisegno, rifatta da un secondo calcolo che non vede il primo.</p></li><li class="rivela r4"><span class="etichetta">04</span><p data-i="w4">Un verdetto con la sua condizione, poi due campioni al banco prima della serie.</p></li></ol>
+  <div class="griglia g-due g-serve">
+    <div class="rivela"><span class="etichetta" data-i="w_srv">Che cosa ci serve</span><ul class="g-lista"><li data-i="w_s1">Lo STEP del pezzo, o dell'assieme</li><li data-i="w_s2">Dove si appoggia e dove spinge</li><li data-i="w_s3">Quanti pezzi all'anno, e in quante versioni</li><li data-i="w_s4">La finitura richiesta e come si monta</li></ul></div>
+    <div class="rivela r2"><span class="etichetta" data-i="w_ric">Che cosa ricevete</span><p class="lead lead--corpo" data-i="w_ric_p">Una scheda con il pezzo di oggi, il ridisegno, il costo di entrambi e il verdetto. Solo polimero: SLS, SAF e FDM, con sistema qualità ISO 9001 e ISO 14001.</p></div>
+  </div>
+</section>
+</main>
+
+<!-- STRISCIA FINALE (manuale 4.12) · nero, la cornice smussata della testata: chiude ogni pagina con le tre chiamate all'azione.
+     Parte comune (_lavoro/r07/parti/striscia.html); una pagina la toglie con "striscia": false nei META. -->
+<section class="striscia su-nero" id="contatti-rapidi" aria-labelledby="h-fine">
+  <div class="cornice cornice--fine rivela">
+    <div class="cornice-dentro striscia-dentro">
+      <h2 id="h-fine" data-i="fine_t">Mandateci lo STEP di un componente.</h2>
+      <p class="lead" data-i="fine_p">Vi diciamo anche quando non conviene.</p>
+      <div class="striscia-azioni">
+        <a class="btn btn--primario btn--g" href="https://robertoalberiowork-lang.github.io/dpg-dicembre/preventivo.html" data-i="cta_file">Inviate STEP o STL</a>
+        <a class="btn btn--contorno btn--g" href="mailto:info@duepigreco3d.it?subject=Parlare%20con%20un%20tecnico" data-i="cta_tecnico">Parlate con un tecnico</a>
+        <a class="btn btn--contorno btn--g" href="https://robertoalberiowork-lang.github.io/dpg-dicembre/casi.html#schede" data-i="cta_scheda">Richiedete una scheda</a>
+      </div>
+      <p class="striscia-contatti"><a href="mailto:info@duepigreco3d.it">info@duepigreco3d.it</a><a href="tel:+390423715172">+39 0423 715172</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- PIEDE (manuale 4.13) · secondo nero. Parte comune (_lavoro/r07/parti/piede.html); il build scrive il codice del documento -->
+<footer class="piede su-nero" id="contatti">
+  <div class="griglia piede-alto">
+    <div class="piede-marchio">
+      <a class="marchio" href="https://robertoalberiowork-lang.github.io/dpg-dicembre/index.html" aria-label="Due Pi Greco, home"><span class="logo"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 855 1002" role="img" aria-label="Due Pi Greco"><title>Due Pi Greco</title><g transform="translate(0.000000,1002.000000) scale(0.100000,-0.100000)" fill-rule="evenodd"><path class="dpg-nero" fill="#0B0B0C" d="M2185 8777 c-3 -7 -4 -120 -3 -252 l3 -240 2850 -5 c1568 -3 2851 -6 2853 -8 1 -1 1 -1634 0 -3629 l-3 -3628 -3630 0 -3630 0 -3 2839 c-1 2078 -5 2843 -13 2852 -12 15 -448 21 -483 8 -15 -6 -16 -288 -16 -3105 l0 -3099 26 -10 c41 -16 8226 -13 8247 3 16 11 17 274 15 4147 l-3 4135 -3103 3 c-2502 2 -3104 0 -3107 -11z"/><path class="dpg-rosso" fill="#ED1B24" d="M555 9234 c-11 -2 -47 -9 -80 -16 -166 -31 -303 -146 -351 -294 -23 -73 -32 -335 -12 -352 12 -9 69 -12 224 -10 l209 3 11 90 c15 114 27 146 67 176 31 23 38 24 199 24 l168 0 37 -38 38 -37 0 -124 c0 -192 8 -187 -415 -291 -325 -80 -374 -100 -451 -182 -89 -95 -94 -120 -94 -483 l0 -315 715 0 715 0 0 190 0 190 -490 5 -490 5 -3 35 c-4 47 34 120 74 142 17 10 69 27 115 38 110 27 253 63 379 97 335 91 429 226 417 596 -8 225 -38 320 -133 414 -115 112 -211 136 -564 139 -146 1 -274 1 -285 -2z M2289 6883 c-23 -38 -72 -113 -108 -168 -35 -55 -82 -127 -103 -159 -21 -33 -38 -67 -38 -77 0 -11 27 -34 73 -63 257 -160 309 -192 325 -201 9 -6 36 -23 60 -38 23 -15 59 -37 80 -48 20 -11 51 -29 67 -39 17 -10 41 -25 55 -33 14 -7 84 -47 155 -89 127 -73 263 -148 316 -175 15 -7 32 -20 39 -28 13 -16 13 -19 -20 -140 -12 -44 -26 -96 -30 -115 -4 -19 -25 -98 -45 -175 -21 -77 -41 -156 -45 -176 -3 -19 -10 -41 -14 -47 -3 -6 -10 -30 -15 -54 -5 -24 -26 -106 -46 -183 -21 -77 -41 -156 -45 -175 -4 -19 -25 -98 -45 -175 -21 -77 -41 -156 -45 -175 -5 -19 -18 -71 -30 -115 -12 -44 -26 -96 -30 -115 -5 -19 -18 -71 -30 -115 -12 -44 -26 -96 -30 -115 -4 -19 -25 -98 -45 -175 -21 -77 -41 -156 -45 -175 -9 -38 -56 -215 -91 -345 -11 -44 -25 -96 -29 -115 -5 -19 -18 -71 -30 -115 -12 -44 -26 -96 -30 -115 -4 -19 -15 -62 -24 -95 -23 -86 -21 -103 12 -111 15 -4 70 -18 122 -32 52 -13 111 -28 130 -32 19 -4 71 -18 115 -31 44 -12 98 -23 119 -23 43 -1 43 -2 79 139 9 33 21 80 28 105 6 25 15 61 19 80 4 19 18 71 30 115 12 44 26 96 30 115 4 19 22 87 38 150 87 330 105 398 112 431 3 19 10 41 14 47 3 6 10 30 15 54 5 24 25 106 46 183 20 77 41 156 45 175 4 19 22 87 38 150 85 321 105 398 112 430 4 19 18 71 30 115 12 44 26 96 30 115 4 19 25 98 45 175 21 77 41 156 46 175 54 232 56 234 127 204 127 -55 332 -106 422 -107 78 0 206 30 369 89 114 41 119 41 127 7 3 -16 10 -41 15 -58 5 -16 23 -84 39 -150 38 -144 81 -309 122 -465 16 -63 34 -131 38 -150 4 -19 24 -98 45 -175 50 -193 89 -340 140 -540 24 -93 58 -224 75 -290 18 -66 36 -136 40 -155 4 -19 18 -71 30 -115 12 -44 26 -96 30 -115 4 -19 18 -71 30 -115 12 -44 25 -96 30 -115 4 -19 24 -96 43 -170 48 -181 73 -279 81 -314 7 -27 9 -28 54 -23 26 3 72 13 102 22 53 15 294 79 335 89 11 3 32 7 48 11 32 6 34 23 11 104 -22 81 -40 147 -59 221 -9 36 -22 88 -29 115 -8 28 -20 77 -29 110 -52 199 -65 251 -92 355 -10 36 -23 88 -30 115 -7 28 -19 70 -26 95 -6 25 -15 61 -19 80 -7 35 -52 204 -92 350 -11 41 -24 91 -28 110 -4 19 -24 98 -45 175 -20 77 -41 156 -45 175 -4 19 -18 71 -30 115 -12 44 -25 96 -30 115 -7 32 -31 124 -112 430 -16 63 -34 131 -38 150 -14 65 -32 135 -45 175 -25 74 -28 121 -10 139 9 9 20 16 25 16 5 0 44 20 86 45 41 25 78 45 81 45 3 0 39 20 80 45 40 25 76 45 79 45 7 0 583 348 717 433 53 34 97 68 97 76 0 8 -20 44 -43 80 -24 37 -64 98 -89 136 -129 201 -160 246 -172 251 -8 3 -60 -24 -117 -60 -148 -93 -623 -378 -694 -417 -33 -18 -73 -40 -90 -50 -16 -10 -50 -29 -75 -42 -25 -14 -74 -41 -110 -61 -184 -102 -527 -265 -660 -313 -158 -59 -207 -53 -459 54 -79 34 -460 223 -541 270 -19 11 -71 39 -115 63 -94 51 -313 176 -430 247 -114 67 -357 217 -422 260 -46 29 -89 53 -97 53 -7 0 -33 -30 -57 -67z"/></g></svg></span><b>DUE PI GRECO</b></a>
+      <p data-i="p_claim">Produzione additiva industriale per serie piccole e medie.</p>
+      <address class="piede-sedi">Via delle Industrie 18/20, Ponzano Veneto (TV)<br>Via Roma 55, Resana (TV)</address>
+    </div>
+    <nav class="piede-col piede-col--prima" aria-labelledby="pc1"><h2 class="etichetta piede-tit" id="pc1" data-i="p_settori">Settori</h2>
+      <a href="https://robertoalberiowork-lang.github.io/dpg-dicembre/settore-oem.html" data-i="p_s1">Macchine industriali e OEM</a><a href="https://robertoalberiowork-lang.github.io/dpg-dicembre/settore-vsp.html" data-i="p_s2">Mezzi speciali e allestimenti</a><a href="https://robertoalberiowork-lang.github.io/dpg-dicembre/settore-phm.html" data-i="p_s3">Pharma e macchine di processo</a></nav>
+    <nav class="piede-col" aria-labelledby="pc2"><h2 class="etichetta piede-tit" id="pc2" data-i="p_espl">Esplora</h2>
+      <a href="https://robertoalberiowork-lang.github.io/dpg-dicembre/tecnologie.html" data-i="nav_tec">Tecnologie</a><a href="https://robertoalberiowork-lang.github.io/dpg-dicembre/applicazioni.html" data-i="nav_app">Applicazioni</a><a href="https://robertoalberiowork-lang.github.io/dpg-dicembre/materiali.html" data-i="nav_mat">Materiali</a>
+      <a href="https://robertoalberiowork-lang.github.io/dpg-dicembre/casi.html" data-i="nav_casi">Casi</a><a href="https://robertoalberiowork-lang.github.io/dpg-dicembre/casi.html#schede" data-i="nav_schede">Schede PDF</a><a href="https://robertoalberiowork-lang.github.io/dpg-dicembre/faq.html" data-i="nav_ris_faq">Domande frequenti</a><a href="https://robertoalberiowork-lang.github.io/dpg-dicembre/preventivo.html" data-i="nav_prev">Preventivo</a></nav>
+    <div class="piede-col"><h2 class="etichetta piede-tit" data-i="p_contatti">Contatti</h2>
+      <a href="mailto:info@duepigreco3d.it">info@duepigreco3d.it</a><a href="tel:+390423715172">+39 0423 715172</a>
+      <a href="https://duepigreco3d.it">duepigreco3d.it</a><a href="https://robertoalberiowork-lang.github.io/dpg-dicembre/contatti.html" data-i="nav_cont">Contatti</a></div>
+  </div>
+  <div class="griglia piede-legale">
+    <p>Due Pi Greco S.r.l. · <span data-i="p_iva">P.IVA</span> <span class="mono">04499050286</span></p>
+    <dl class="iscrizioni">
+      <div><dt data-i="c_doc">Documento</dt><dd>DPG-WEB · Ridisegno del pezzo</dd></div>
+      <div><dt data-i="c_rev">Revisione</dt><dd>Rev. 07 · demo</dd></div>
+      <div><dt data-i="c_anno">Anno</dt><dd>2026</dd></div>
+      <div><dt data-i="c_note">Note</dt><dd data-i="c_de">DE: bozza da rileggere</dd></div>
+    </dl>
+  </div>
+</footer>
+
+<script>
+const I18N={
+"it": {
+"c_anno": "Anno",
+"c_de": "DE: bozza da rileggere",
+"c_doc": "Documento",
+"c_note": "Note",
+"c_rev": "Revisione",
+"cta_file": "Inviate STEP o STL",
+"cta_scheda": "Richiedete una scheda",
+"cta_tecnico": "Parlate con un tecnico",
+"fine_p": "Vi diciamo anche quando non conviene.",
+"fine_t": "Mandateci lo STEP di un componente.",
+"lingua": "Lingua",
+"meta_d": "Design generativo in polimero: dall'applicazione al pezzo ridisegnato per la produzione additiva. Stessa funzione, meno materiale dove non lavora.",
+"nav_app": "Applicazioni",
+"nav_casi": "Casi",
+"nav_chiudi": "Chiudi",
+"nav_cont": "Contatti",
+"nav_fam": "Famiglie di parti",
+"nav_home": "Home",
+"nav_mat": "Materiali",
+"nav_menu": "Menu",
+"nav_prev": "Preventivo",
+"nav_ris_faq": "Domande frequenti",
+"nav_s1d": "carter, formati, attrezzaggi, ricambi",
+"nav_s2d": "allestimenti, flotte, finitura da carrozzeria",
+"nav_s3d": "parti a formato, dossier, cleanroom",
+"nav_schede": "Schede PDF",
+"nav_set": "Settori",
+"nav_tec": "Tecnologie",
+"nav_tutti": "Tutte le applicazioni",
+"p_claim": "Produzione additiva industriale per serie piccole e medie.",
+"p_contatti": "Contatti",
+"p_espl": "Esplora",
+"p_iva": "P.IVA",
+"p_s1": "Macchine industriali e OEM",
+"p_s2": "Mezzi speciali e allestimenti",
+"p_s3": "Pharma e macchine di processo",
+"p_settori": "Settori",
+"s_o": "03 · Strutture meccaniche efficienti",
+"s_t": "La forma porta il carico, non la massa.",
+"salta": "Vai al contenuto",
+"titolo": "Ridisegno del pezzo · Due Pi Greco",
+"top_c": "Contatti",
+"g_bric": "Ridisegno del pezzo",
+"g_h1": "Lo stesso pezzo, disegnato per l'additive.",
+"g_lead": "Design generativo in polimero. Partiamo da che cosa fa il pezzo nella vostra macchina e lo ridisegniamo per il processo che lo produce: stessa funzione, meno di quello che non lavora.",
+"g_cta": "Mandateci lo STEP",
+"g_sito": "Il sito Due Pi Greco",
+"g_oggi": "Con i vincoli di oggi",
+"g_ridis": "Progettato per la sinterizzazione",
+"g_alt_h1": "Rendering: stella portabottiglie fatta di lastre piatte, tasche dritte e distanziali",
+"g_alt_h2": "Rendering: la stessa stella ridisegnata, con tasche sagomate, segmenti a scatto e nervature",
+"g_resa": "Resa illustrativa, non un pezzo di un cliente.",
+"a_o": "01 · Prima del disegno",
+"a_t": "Si parte da che cosa fa il pezzo.",
+"a_p": "Il design generativo non comincia dal file. Comincia dall'applicazione: la macchina, la linea, la mano che usa il pezzo. Il componente si guarda dentro tutto il sistema.",
+"a1_t": "Il sistema",
+"a1_p": "Che cosa tocca il pezzo, che cosa porta, che cosa gli sta intorno. Un attacco che il cliente ha già si tiene: la libertà sta dentro.",
+"a2_t": "Il montaggio",
+"a2_p": "Chi lo monta, in che ordine, con quali attrezzi. Riferimenti che si trovano da soli, scatti al posto di viti, meno pezzi da contare.",
+"a3_t": "La funzione",
+"a3_p": "Dove si appoggia, dove spinge, che cosa non deve mai muoversi. Il materiale va dove passa il carico.",
+"a4_t": "L'ergonomia",
+"a4_p": "La presa, il gesto, quante volte al giorno. Un pezzo che si usa bene si monta meglio e si rompe meno.",
+"a5_t": "La produzione",
+"a5_p": "Come sta in macchina, quale finitura serve, quanti pezzi all'anno. Il disegno tiene conto del processo fin dall'inizio.",
+"a_r": "Il ridisegno vale solo se il pezzo continua a fare il suo lavoro nel vostro sistema.",
+"l_o": "02 · Dove rende",
+"l_t": "Tre leve, tre casi.",
+"l_p": "Stessa macchina, stesso materiale, stessa finitura: si cambia solo il disegno. I numeri sono stime di calcolo sul costo del pezzo, fatte con la stessa scheda per oggi e per il ridisegno.",
+"l1_t": "Il materiale dove il pezzo si piega",
+"l1_p": "Una dima che lavora a sbalzo, oggi svuotata con una pelle di spessore costante e celle tutte uguali. Il ridisegno mette le pareti dove la dima si piega: un cassone più spesso alla radice. Fuori, la forma resta identica.",
+"l1_n": "−17% di materiale · −8% di costo del pezzo",
+"l1_s": "Due calcoli indipendenti concordano. Prima della serie, due campioni al banco.",
+"l1_alt": "Rendering: sezione di una dima, a confronto lo svuotato a celle e il cassone ridisegnato in azzurro",
+"l2_t": "La fase che sparisce",
+"l2_p": "La copertura di un braccio robot. Il portante si tinge nero in massa invece di essere verniciato, e prende nel pezzo culle, cerniera e sedi delle viti. Il risparmio non viene dal materiale: viene dalla verniciatura che non c'è più.",
+"l2_n": "−15/17% di costo del pezzo",
+"l2_s": "Se la macchina del nero prende il pezzo intero e il cliente accetta il nero.",
+"l2_alt": "Rendering: portante nero di una copertura, con culle, cerniera e sedi delle viti segnate in azzurro",
+"l3_t": "Pezzi piccoli, serie grandi",
+"l3_p": "Una clip a scatto da diecimila pezzi. Più sottile dove non lavora, gancio a sezione variabile, dieci clip unite in una stecca che si stacca al montaggio.",
+"l3_n": "da 0,155 a 0,080 € di costo a pezzo",
+"l3_s": "Stima a 10.000 pezzi. La tenuta va provata sui campioni.",
+"l3_alt": "Rendering: dieci clip a scatto unite in una stecca",
+"l_nota": "Stime di calcolo. Nessuno di questi ridisegni è ancora in produzione: ogni scheda dice che cosa serve per verificarla.",
+"stima": "Stima di calcolo",
+"s_p": "Una mensola di prova: 120 mm a sbalzo, due viti a parete, lo stesso carico in punta. Tre modi di farla, con lo stesso calcolo.",
+"s_c1": "Versione",
+"s_c2": "Massa",
+"s_c3": "Carico per grammo",
+"s_r1": "Piena",
+"s_r2": "Svuotata, come si fa oggi",
+"s_r3": "Albero, o arco con tirante",
+"s_d": "Lo stesso lavoro con un sesto del materiale. Confronto di calcolo, non una prova di laboratorio.",
+"s_alt1": "Rendering: staffa portacavi in lamiera piegata, con il connettore",
+"s_alt2": "Rendering: la stessa staffa ridisegnata, con sede sagomata, linguetta e guidacavi",
+"s_alt3": "Rendering: guida a gabbia fatta di tondini e anelli, a confronto con la versione alleggerita in azzurro",
+"s_g": "Una guida a gabbia: tondini e anelli solo dove passa il prodotto.",
+"n_o": "04 · Strutture ispirate alla natura",
+"n_t": "La natura dà le idee. Il calcolo decide.",
+"n_p": "Il nido d'ape, l'osso con la sua pelle e il suo scheletro interno, le ossa cave degli uccelli, le radici che si allargano all'attacco, le spugne di vetro dei fondali. Sono soluzioni provate da milioni di anni, ciascuna per il suo carico.",
+"n_p2": "Nella mensola di prova le forme copiate alla lettera hanno portato da 4,4 a 5,2 N per grammo. L'albero e l'arco con tirante, che dalla natura prendono il principio e non la forma, sono arrivati a 8,4. Per questo partiamo dal carico vero del vostro pezzo, non da una figura.",
+"n_alt": "Rendering: griglia a nido d'ape con nervature in azzurro e piedi in arancio",
+"n_d": "Una griglia a nido d'ape: qui la struttura che c'è lavora già bene, e la teniamo. È un verdetto anche questo.",
+"c_o": "05 · Il calcolo prima del campione",
+"c_t": "Si simula, poi si produce.",
+"c1_t": "Simulazione fluidodinamica",
+"c1_p": "Per giranti, ventole e condotti: come cambia il flusso quando cambia la forma, prima di produrre il primo pezzo.",
+"c2_t": "Calcolo strutturale",
+"c2_p": "Rigidezza, sforzi, fatica di scatti e lamelle. Il pezzo di oggi, che esiste e funziona, è il controllo che tara il calcolo.",
+"c3_t": "Calcolo numerico",
+"c3_p": "Per i casi che un modello pronto non copre: un meccanismo, una curva di carico, una famiglia di varianti da confrontare.",
+"c4_t": "Un generatore di strutture",
+"c4_p": "In messa a punto: propone strutture meccaniche e le verifica con il calcolo nello stesso passaggio.",
+"c_r": "Ogni numero dice da dove viene: un vostro dato, un nostro calcolo, la scheda del materiale o un'ipotesi.",
+"c_alt": "Rendering: girante alleggerita con nervature sul fondo",
+"c_d": "Una girante alleggerita: nervature sul fondo, controllate con il calcolo del flusso.",
+"r_o": "06 · Riposizionare il prodotto",
+"r_t": "La macchina resta la vostra. Cambia come si presenta.",
+"r_p": "Pochi pezzi, ognuno con una funzione, sugli attacchi che la macchina ha già. Così un prodotto sale di livello senza rifare la carrozzeria e senza uno stampo per ogni versione.",
+"r1": "La luce che dice lo stato, leggibile da lontano",
+"r2": "La cornice del pannello operatore, con la presa giusta",
+"r3": "Maniglie e logo in rilievo, nel colore del marchio",
+"r4": "Tappi e chiusure che portano le funzioni nel pezzo",
+"r5": "La versione per un cliente o una flotta: la variante è un file",
+"r_pr": "Prendiamo principi, non forme",
+"r_pr1": "Interfaccia comune, dentro libero: si tengono gli attacchi del cliente.",
+"r_pr2": "Il materiale fa da meccanismo: scatti, denti e lamelle nel pezzo.",
+"r_pr3": "L'abilità passa dalla mano alla forma: il pezzo si monta giusto da solo.",
+"r_alt1": "Rendering: profilo in alluminio con tappo nero, presa e coperchietti separati",
+"r_alt2": "Rendering: lo stesso profilo con un tappo unico che integra presa e passacavo",
+"r_alt3": "Rendering: la stessa consolle in due versioni, antracite e rossa con uno stemma generico",
+"r_d": "La stessa consolle per due flotte: cambiano colore, comandi e stemma, non lo stampo.",
+"v_o": "07 · Il verdetto può essere no",
+"v_t": "Ve lo diciamo prima di proporre un cambio.",
+"v_p": "Un blocco che il reparto svuota già con camere chiuse guadagna dal ridisegno il 2-3%. Un pezzo il cui costo è quasi tutto ingombro cambia poco, qualunque cosa si tolga dentro. In questi casi la scheda lo scrive, e il pezzo resta com'è.",
+"v_alt": "Rendering: sezione di un blocco già svuotato, a confronto con il ridisegno",
+"w_o": "08 · Come lavoriamo",
+"w_t": "Una variabile alla volta.",
+"w1": "Capire l'applicazione: sistema, montaggio, funzione, ergonomia.",
+"w2": "Partire dal pezzo com'è prodotto oggi, dal file vero del reparto.",
+"w3": "Cambiare solo il disegno. Stessa scheda costo per oggi e per il ridisegno, rifatta da un secondo calcolo che non vede il primo.",
+"w4": "Un verdetto con la sua condizione, poi due campioni al banco prima della serie.",
+"w_srv": "Che cosa ci serve",
+"w_s1": "Lo STEP del pezzo, o dell'assieme",
+"w_s2": "Dove si appoggia e dove spinge",
+"w_s3": "Quanti pezzi all'anno, e in quante versioni",
+"w_s4": "La finitura richiesta e come si monta",
+"w_ric": "Che cosa ricevete",
+"w_ric_p": "Una scheda con il pezzo di oggi, il ridisegno, il costo di entrambi e il verdetto. Solo polimero: SLS, SAF e FDM, con sistema qualità ISO 9001 e ISO 14001."
+},
+"de": {
+"c_anno": "Jahr",
+"c_de": "DE: Entwurf, Korrektur ausstehend",
+"c_doc": "Dokument",
+"c_note": "Hinweis",
+"c_rev": "Revision",
+"cta_file": "STEP oder STL senden",
+"cta_scheda": "PDF-Blatt anfordern",
+"cta_tecnico": "Mit einem Techniker sprechen",
+"fine_p": "Wir sagen Ihnen auch, wann es sich nicht lohnt.",
+"fine_t": "Schicken Sie uns die STEP-Datei eines Bauteils.",
+"lingua": "Sprache",
+"meta_d": "Generatives Design in Polymer: von der Anwendung zum Bauteil, neu konstruiert für die additive Fertigung. Gleiche Funktion, weniger Material, wo es nicht arbeitet.",
+"nav_app": "Anwendungen",
+"nav_casi": "Referenzen",
+"nav_chiudi": "Schließen",
+"nav_cont": "Kontakt",
+"nav_fam": "Teilefamilien",
+"nav_home": "Start",
+"nav_mat": "Werkstoffe",
+"nav_menu": "Menü",
+"nav_prev": "Richtpreis",
+"nav_ris_faq": "Häufige Fragen",
+"nav_s1d": "Gehäuse, Formatteile, Vorrichtungen, Ersatzteile",
+"nav_s2d": "Aufbauten, Flotten, Lackierung in Karosseriequalität",
+"nav_s3d": "Formatteile, Dossier, Reinraum",
+"nav_schede": "PDF-Blätter",
+"nav_set": "Branchen",
+"nav_tec": "Technologien",
+"nav_tutti": "Alle Anwendungen",
+"p_claim": "Industrielle additive Fertigung für kleine und mittlere Serien.",
+"p_contatti": "Kontakt",
+"p_espl": "Entdecken",
+"p_iva": "USt-IdNr.",
+"p_s1": "Maschinenbau und OEM",
+"p_s2": "Sonderfahrzeuge und Aufbauten",
+"p_s3": "Pharma und Prozessmaschinen",
+"p_settori": "Branchen",
+"s_o": "03 · Effiziente mechanische Strukturen",
+"s_t": "Die Form trägt die Last, nicht die Masse.",
+"salta": "Zum Inhalt springen",
+"titolo": "Neukonstruktion des Bauteils · Due Pi Greco",
+"top_c": "Kontakt",
+"g_bric": "Neukonstruktion",
+"g_h1": "Dasselbe Bauteil, konstruiert für die additive Fertigung.",
+"g_lead": "Generatives Design in Polymer. Wir beginnen bei der Aufgabe des Bauteils in Ihrer Maschine und konstruieren es neu für das Verfahren, das es fertigt: gleiche Funktion, weniger von dem, was nicht arbeitet.",
+"g_cta": "Senden Sie uns die STEP-Datei",
+"g_sito": "Die Website von Due Pi Greco",
+"g_oggi": "Mit den heutigen Vorgaben",
+"g_ridis": "Konstruiert für das Sintern",
+"g_alt_h1": "Rendering: Flaschenstern aus flachen Platten, geraden Taschen und Distanzhülsen",
+"g_alt_h2": "Rendering: derselbe Stern neu konstruiert, mit geformten Taschen, Schnappsegmenten und Rippen",
+"g_resa": "Illustrative Darstellung, kein Kundenteil.",
+"a_o": "01 · Vor der Konstruktion",
+"a_t": "Wir beginnen bei dem, was das Bauteil tut.",
+"a_p": "Generatives Design beginnt nicht bei der Datei. Es beginnt bei der Anwendung: der Maschine, der Linie, der Hand, die das Bauteil benutzt. Das Bauteil wird im ganzen System betrachtet.",
+"a1_t": "Das System",
+"a1_p": "Was das Bauteil berührt, was es trägt, was es umgibt. Eine Schnittstelle, die der Kunde schon hat, bleibt: die Freiheit liegt im Inneren.",
+"a2_t": "Die Montage",
+"a2_p": "Wer es montiert, in welcher Reihenfolge, mit welchem Werkzeug. Bezüge, die sich von selbst finden, Schnapper statt Schrauben, weniger Teile zum Zählen.",
+"a3_t": "Die Funktion",
+"a3_p": "Wo es aufliegt, wo es drückt, was sich nie bewegen darf. Das Material kommt dorthin, wo die Last verläuft.",
+"a4_t": "Die Ergonomie",
+"a4_p": "Der Griff, die Bewegung, wie oft am Tag. Ein Teil, das sich gut benutzen lässt, wird besser montiert und bricht seltener.",
+"a5_t": "Die Fertigung",
+"a5_p": "Wie es in der Maschine liegt, welche Oberfläche nötig ist, wie viele Teile pro Jahr. Die Konstruktion berücksichtigt das Verfahren von Anfang an.",
+"a_r": "Die Neukonstruktion zählt nur, wenn das Bauteil in Ihrem System seine Arbeit weiter tut.",
+"l_o": "02 · Wo es sich lohnt",
+"l_t": "Drei Hebel, drei Fälle.",
+"l_p": "Gleiche Maschine, gleiches Material, gleiche Oberfläche: nur die Konstruktion ändert sich. Die Zahlen sind rechnerische Schätzungen der Bauteilkosten, mit derselben Kalkulation für heute und für die Neukonstruktion.",
+"l1_t": "Material dort, wo sich das Bauteil biegt",
+"l1_p": "Eine Lehre, die auskragend arbeitet, heute ausgehöhlt mit einer Haut konstanter Dicke und lauter gleichen Zellen. Die Neukonstruktion setzt die Wände dorthin, wo sich die Lehre biegt: ein Kasten, an der Wurzel dicker. Außen bleibt die Form identisch.",
+"l1_n": "−17 % Material · −8 % Bauteilkosten",
+"l1_s": "Zwei unabhängige Berechnungen stimmen überein. Vor der Serie zwei Muster auf dem Prüfstand.",
+"l1_alt": "Rendering: Schnitt einer Lehre, im Vergleich die Zellstruktur und der neu konstruierte Kasten in Blau",
+"l2_t": "Der Arbeitsschritt, der wegfällt",
+"l2_p": "Die Abdeckung eines Roboterarms. Der Träger wird schwarz durchgefärbt statt lackiert und nimmt Auflagen, Scharnier und Schraubensitze ins Teil auf. Die Einsparung kommt nicht vom Material: sie kommt vom Lackieren, das entfällt.",
+"l2_n": "−15/17 % Bauteilkosten",
+"l2_s": "Wenn die Färbeanlage das ganze Teil aufnimmt und der Kunde Schwarz akzeptiert.",
+"l2_alt": "Rendering: schwarzer Träger einer Abdeckung, Auflagen, Scharnier und Schraubensitze in Blau markiert",
+"l3_t": "Kleine Teile, große Serien",
+"l3_p": "Ein Schnappclip in zehntausend Stück. Dünner, wo er nicht arbeitet, Haken mit veränderlichem Querschnitt, zehn Clips in einer Leiste, die bei der Montage abgebrochen wird.",
+"l3_n": "von 0,155 auf 0,080 € Kosten pro Stück",
+"l3_s": "Schätzung bei 10.000 Stück. Der Halt ist an Mustern zu prüfen.",
+"l3_alt": "Rendering: zehn Schnappclips in einer Leiste",
+"l_nota": "Rechnerische Schätzungen. Keine dieser Neukonstruktionen ist bereits in Produktion: jedes Datenblatt sagt, was zur Prüfung nötig ist.",
+"stima": "Rechnerische Schätzung",
+"s_p": "Eine Testkonsole: 120 mm auskragend, zwei Schrauben an der Wand, dieselbe Last an der Spitze. Drei Arten, sie zu bauen, mit derselben Berechnung.",
+"s_c1": "Version",
+"s_c2": "Masse",
+"s_c3": "Last pro Gramm",
+"s_r1": "Massiv",
+"s_r2": "Ausgehöhlt, wie heute üblich",
+"s_r3": "Baum oder Bogen mit Zugband",
+"s_d": "Dieselbe Arbeit mit einem Sechstel des Materials. Rechnerischer Vergleich, keine Laborprüfung.",
+"s_alt1": "Rendering: Kabelhalter aus gebogenem Blech, mit Steckverbinder",
+"s_alt2": "Rendering: derselbe Halter neu konstruiert, mit geformtem Sitz, Lasche und Kabelführung",
+"s_alt3": "Rendering: Käfigführung aus Stäben und Ringen, im Vergleich mit der leichteren Version in Blau",
+"s_g": "Eine Käfigführung: Stäbe und Ringe nur dort, wo das Produkt läuft.",
+"n_o": "04 · Von der Natur inspirierte Strukturen",
+"n_t": "Die Natur liefert die Ideen. Die Berechnung entscheidet.",
+"n_p": "Die Wabe, der Knochen mit seiner Haut und seinem inneren Gerüst, die hohlen Knochen der Vögel, die Wurzeln, die sich am Ansatz verbreitern, die Glasschwämme der Tiefsee. Lösungen, seit Millionen Jahren erprobt, jede für ihre Last.",
+"n_p2": "Bei der Testkonsole trugen wörtlich kopierte Formen 4,4 bis 5,2 N pro Gramm. Baum und Bogen mit Zugband, die von der Natur das Prinzip übernehmen und nicht die Form, kamen auf 8,4. Deshalb beginnen wir bei der echten Last Ihres Bauteils, nicht bei einem Bild.",
+"n_alt": "Rendering: Wabengitter mit Rippen in Blau und Füßen in Orange",
+"n_d": "Ein Wabengitter: hier arbeitet die vorhandene Struktur schon gut, und wir behalten sie. Auch das ist ein Ergebnis.",
+"c_o": "05 · Die Berechnung vor dem Muster",
+"c_t": "Erst simulieren, dann fertigen.",
+"c1_t": "Strömungssimulation",
+"c1_p": "Für Laufräder, Lüfter und Kanäle: wie sich die Strömung ändert, wenn sich die Form ändert, bevor das erste Teil gefertigt wird.",
+"c2_t": "Strukturberechnung",
+"c2_p": "Steifigkeit, Spannungen, Ermüdung von Schnappern und Lamellen. Das heutige Teil, das existiert und funktioniert, ist die Kontrolle, die die Berechnung kalibriert.",
+"c3_t": "Numerische Berechnung",
+"c3_p": "Für Fälle, die ein fertiges Modell nicht abdeckt: ein Mechanismus, eine Lastkurve, eine Familie von Varianten zum Vergleichen.",
+"c4_t": "Ein Strukturgenerator",
+"c4_p": "In Entwicklung: er schlägt mechanische Strukturen vor und prüft sie im selben Schritt rechnerisch.",
+"c_r": "Jede Zahl sagt, woher sie kommt: eine Angabe von Ihnen, eine Berechnung von uns, das Materialdatenblatt oder eine Annahme.",
+"c_alt": "Rendering: erleichtertes Laufrad mit Rippen am Boden",
+"c_d": "Ein erleichtertes Laufrad: Rippen am Boden, mit der Strömungsberechnung geprüft.",
+"r_o": "06 · Das Produkt neu positionieren",
+"r_t": "Die Maschine bleibt Ihre. Es ändert sich, wie sie auftritt.",
+"r_p": "Wenige Teile, jedes mit einer Funktion, an den Befestigungen, die die Maschine schon hat. So steigt ein Produkt eine Stufe auf, ohne neue Verkleidung und ohne ein Werkzeug pro Version.",
+"r1": "Das Licht, das den Zustand zeigt, aus der Ferne lesbar",
+"r2": "Der Rahmen des Bedienfelds, mit dem richtigen Griff",
+"r3": "Griffe und Logo im Relief, in der Markenfarbe",
+"r4": "Kappen und Abschlüsse, die Funktionen ins Teil bringen",
+"r5": "Die Version für einen Kunden oder eine Flotte: die Variante ist eine Datei",
+"r_pr": "Wir übernehmen Prinzipien, keine Formen",
+"r_pr1": "Gemeinsame Schnittstelle, freies Inneres: die Befestigungen des Kunden bleiben.",
+"r_pr2": "Das Material wird zum Mechanismus: Schnapper, Zähne und Lamellen im Teil.",
+"r_pr3": "Das Können geht von der Hand in die Form über: das Teil wird von selbst richtig montiert.",
+"r_alt1": "Rendering: Aluminiumprofil mit schwarzer Kappe, Buchse und separaten Abdeckungen",
+"r_alt2": "Rendering: dasselbe Profil mit einer einzigen Kappe, die Buchse und Kabeldurchführung integriert",
+"r_alt3": "Rendering: dieselbe Konsole in zwei Versionen, anthrazit und rot mit einem neutralen Wappen",
+"r_d": "Dieselbe Konsole für zwei Flotten: Farbe, Bedienelemente und Wappen ändern sich, nicht das Werkzeug.",
+"v_o": "07 · Das Ergebnis kann Nein sein",
+"v_t": "Wir sagen es Ihnen, bevor wir eine Änderung vorschlagen.",
+"v_p": "Ein Block, den die Fertigung schon mit geschlossenen Kammern aushöhlt, gewinnt durch die Neukonstruktion 2-3 %. Ein Teil, dessen Kosten fast nur vom Bauraum abhängen, ändert sich wenig, egal was man innen wegnimmt. In diesen Fällen steht es im Datenblatt, und das Teil bleibt, wie es ist.",
+"v_alt": "Rendering: Schnitt eines bereits ausgehöhlten Blocks, im Vergleich zur Neukonstruktion",
+"w_o": "08 · Wie wir arbeiten",
+"w_t": "Eine Variable nach der anderen.",
+"w1": "Die Anwendung verstehen: System, Montage, Funktion, Ergonomie.",
+"w2": "Vom Teil ausgehen, wie es heute gefertigt wird, aus der echten Fertigungsdatei.",
+"w3": "Nur die Konstruktion ändern. Dieselbe Kalkulation für heute und für die Neukonstruktion, nachgerechnet von einer zweiten Berechnung, die die erste nicht kennt.",
+"w4": "Ein Ergebnis mit seiner Bedingung, dann zwei Muster auf dem Prüfstand vor der Serie.",
+"w_srv": "Was wir brauchen",
+"w_s1": "Die STEP-Datei des Teils oder der Baugruppe",
+"w_s2": "Wo es aufliegt und wo es drückt",
+"w_s3": "Wie viele Teile pro Jahr, in wie vielen Versionen",
+"w_s4": "Die geforderte Oberfläche und wie es montiert wird",
+"w_ric": "Was Sie erhalten",
+"w_ric_p": "Ein Datenblatt mit dem heutigen Teil, der Neukonstruktion, den Kosten beider und dem Ergebnis. Nur Polymer: SLS, SAF und FDM, mit Qualitätssystem ISO 9001 und ISO 14001."
+},
+"en": {
+"c_anno": "Year",
+"c_de": "DE: draft, under review",
+"c_doc": "Document",
+"c_note": "Note",
+"c_rev": "Revision",
+"cta_file": "Send STEP or STL",
+"cta_scheda": "Request a sheet",
+"cta_tecnico": "Talk to an engineer",
+"fine_p": "We also tell you when it does not pay.",
+"fine_t": "Send us the STEP file of a component.",
+"lingua": "Language",
+"meta_d": "Generative design in polymer: from the application to a part redesigned for additive manufacturing. Same function, less material where it does no work.",
+"nav_app": "Applications",
+"nav_casi": "Case studies",
+"nav_chiudi": "Close",
+"nav_cont": "Contact",
+"nav_fam": "Part families",
+"nav_home": "Home",
+"nav_mat": "Materials",
+"nav_menu": "Menu",
+"nav_prev": "Quote",
+"nav_ris_faq": "FAQ",
+"nav_s1d": "guards, format parts, fixtures, spares",
+"nav_s2d": "outfitting, fleets, body-shop finish",
+"nav_s3d": "format parts, dossier, cleanroom",
+"nav_schede": "PDF sheets",
+"nav_set": "Sectors",
+"nav_tec": "Technologies",
+"nav_tutti": "All applications",
+"p_claim": "Industrial additive manufacturing for small and medium series.",
+"p_contatti": "Contact",
+"p_espl": "Explore",
+"p_iva": "VAT no.",
+"p_s1": "Industrial machinery and OEM",
+"p_s2": "Special vehicles and outfitting",
+"p_s3": "Pharma and process machinery",
+"p_settori": "Sectors",
+"s_o": "03 · Efficient mechanical structures",
+"s_t": "Shape carries the load, not mass.",
+"salta": "Skip to content",
+"titolo": "Part redesign · Due Pi Greco",
+"top_c": "Contact",
+"g_bric": "Part redesign",
+"g_h1": "The same part, designed for additive.",
+"g_lead": "Generative design in polymer. We start from what the part does in your machine and redesign it for the process that makes it: same function, less of what does no work.",
+"g_cta": "Send us the STEP file",
+"g_sito": "The Due Pi Greco website",
+"g_oggi": "With today's constraints",
+"g_ridis": "Designed for sintering",
+"g_alt_h1": "Render: bottle star wheel made of flat plates, straight pockets and spacers",
+"g_alt_h2": "Render: the same star wheel redesigned, with shaped pockets, snap-fit segments and ribs",
+"g_resa": "Illustrative render, not a customer's part.",
+"a_o": "01 · Before the drawing",
+"a_t": "We start from what the part does.",
+"a_p": "Generative design does not start from the file. It starts from the application: the machine, the line, the hand that uses the part. The component is looked at within the whole system.",
+"a1_t": "The system",
+"a1_p": "What the part touches, what it carries, what surrounds it. An interface the customer already has stays: the freedom is inside.",
+"a2_t": "The assembly",
+"a2_p": "Who assembles it, in what order, with which tools. Datums that locate themselves, snap fits instead of screws, fewer parts to count.",
+"a3_t": "The function",
+"a3_p": "Where it rests, where it pushes, what must never move. The material goes where the load flows.",
+"a4_t": "The ergonomics",
+"a4_p": "The grip, the gesture, how many times a day. A part that is easy to use is easier to fit and breaks less.",
+"a5_t": "The production",
+"a5_p": "How it sits in the machine, which finish it needs, how many parts a year. The design takes the process into account from the start.",
+"a_r": "A redesign only counts if the part keeps doing its job in your system.",
+"l_o": "02 · Where it pays",
+"l_t": "Three levers, three cases.",
+"l_p": "Same machine, same material, same finish: only the design changes. The figures are calculated estimates of the part cost, using the same cost sheet for today and for the redesign.",
+"l1_t": "Material where the part bends",
+"l1_p": "A jig that works as a cantilever, today hollowed with a constant-thickness skin and identical cells. The redesign puts the walls where the jig bends: a box section, thicker at the root. Outside, the shape is identical.",
+"l1_n": "−17% material · −8% part cost",
+"l1_s": "Two independent calculations agree. Before the series, two samples on the bench.",
+"l1_alt": "Render: section of a jig, comparing the cellular hollowing with the redesigned box section in blue",
+"l2_t": "The step that disappears",
+"l2_p": "A robot arm cover. The carrier is dyed black throughout instead of being painted, and takes cradles, hinge and screw seats into the part. The saving does not come from material: it comes from the painting that is no longer there.",
+"l2_n": "−15/17% part cost",
+"l2_s": "If the dyeing unit takes the whole part and the customer accepts black.",
+"l2_alt": "Render: black cover carrier, with cradles, hinge and screw seats marked in blue",
+"l3_t": "Small parts, large series",
+"l3_p": "A snap clip in ten thousand pieces. Thinner where it does no work, a hook with variable section, ten clips joined in a strip that snaps apart at assembly.",
+"l3_n": "from €0.155 to €0.080 cost per piece",
+"l3_s": "Estimate at 10,000 pieces. The hold must be tested on samples.",
+"l3_alt": "Render: ten snap clips joined in a strip",
+"l_nota": "Calculated estimates. None of these redesigns is in production yet: each sheet states what is needed to verify it.",
+"stima": "Calculated estimate",
+"s_p": "A test bracket: 120 mm cantilever, two screws to the wall, the same load at the tip. Three ways to make it, with the same calculation.",
+"s_c1": "Version",
+"s_c2": "Mass",
+"s_c3": "Load per gram",
+"s_r1": "Solid",
+"s_r2": "Hollowed, as done today",
+"s_r3": "Tree, or tied arch",
+"s_d": "The same work with one sixth of the material. A calculated comparison, not a laboratory test.",
+"s_alt1": "Render: cable bracket in bent sheet metal, with the connector",
+"s_alt2": "Render: the same bracket redesigned, with shaped seat, tab and cable guide",
+"s_alt3": "Render: cage guide of rods and rings, compared with the lighter version in blue",
+"s_g": "A cage guide: rods and rings only where the product runs.",
+"n_o": "04 · Nature-inspired structures",
+"n_t": "Nature gives the ideas. Calculation decides.",
+"n_p": "The honeycomb, bone with its skin and inner frame, the hollow bones of birds, roots that widen at the base, deep-sea glass sponges. Solutions tested over millions of years, each for its own load.",
+"n_p2": "On the test bracket, shapes copied literally carried 4.4 to 5.2 N per gram. The tree and the tied arch, which take the principle from nature rather than the shape, reached 8.4. That is why we start from the real load on your part, not from a picture.",
+"n_alt": "Render: honeycomb grid with ribs in blue and feet in orange",
+"n_d": "A honeycomb grid: here the existing structure already works well, and we keep it. That is a verdict too.",
+"c_o": "05 · Calculation before the sample",
+"c_t": "Simulate first, then produce.",
+"c1_t": "Fluid dynamics simulation",
+"c1_p": "For impellers, fans and ducts: how the flow changes when the shape changes, before the first part is made.",
+"c2_t": "Structural analysis",
+"c2_p": "Stiffness, stresses, fatigue of snap fits and flexures. Today's part, which exists and works, is the check that calibrates the calculation.",
+"c3_t": "Numerical computing",
+"c3_p": "For cases a ready-made model does not cover: a mechanism, a load curve, a family of variants to compare.",
+"c4_t": "A structure generator",
+"c4_p": "In development: it proposes mechanical structures and checks them by calculation in the same step.",
+"c_r": "Every figure states where it comes from: your data, our calculation, the material data sheet or an assumption.",
+"c_alt": "Render: lightened impeller with ribs on the base",
+"c_d": "A lightened impeller: ribs on the base, checked with the flow calculation.",
+"r_o": "06 · Repositioning the product",
+"r_t": "The machine stays yours. What changes is how it presents itself.",
+"r_p": "A few parts, each with a function, on the fixings the machine already has. That way a product moves up a level without a new body and without a tool for every version.",
+"r1": "The light that shows the status, readable from afar",
+"r2": "The operator panel bezel, with the right grip",
+"r3": "Handles and embossed logo, in the brand colour",
+"r4": "Caps and closures that bring functions into the part",
+"r5": "The version for a customer or a fleet: the variant is a file",
+"r_pr": "We take principles, not shapes",
+"r_pr1": "Common interface, free interior: the customer's fixings stay.",
+"r_pr2": "The material acts as the mechanism: snaps, teeth and flexures in the part.",
+"r_pr3": "Skill moves from the hand to the shape: the part goes on the right way by itself.",
+"r_alt1": "Render: aluminium profile with black cap, socket and separate covers",
+"r_alt2": "Render: the same profile with a single cap integrating socket and cable entry",
+"r_alt3": "Render: the same console in two versions, anthracite and red with a generic crest",
+"r_d": "The same console for two fleets: colour, controls and crest change, not the tool.",
+"v_o": "07 · The verdict can be no",
+"v_t": "We tell you before proposing a change.",
+"v_p": "A block the shop floor already hollows with closed chambers gains 2-3% from a redesign. A part whose cost is almost all envelope changes little, whatever is removed inside. In these cases the sheet says so, and the part stays as it is.",
+"v_alt": "Render: section of an already hollowed block, compared with the redesign",
+"w_o": "08 · How we work",
+"w_t": "One variable at a time.",
+"w1": "Understand the application: system, assembly, function, ergonomics.",
+"w2": "Start from the part as it is made today, from the real production file.",
+"w3": "Change only the design. The same cost sheet for today and for the redesign, redone by a second calculation that does not see the first.",
+"w4": "A verdict with its condition, then two samples on the bench before the series.",
+"w_srv": "What we need",
+"w_s1": "The STEP file of the part, or of the assembly",
+"w_s2": "Where it rests and where it pushes",
+"w_s3": "How many parts a year, in how many versions",
+"w_s4": "The required finish and how it is assembled",
+"w_ric": "What you receive",
+"w_ric_p": "A sheet with today's part, the redesign, the cost of both and the verdict. Polymer only: SLS, SAF and FDM, with ISO 9001 and ISO 14001 quality system."
+}
+};
+</script>
+<script src="assets/r07.js"></script>
+
+<script>applica();</script>
+</body></html>
